@@ -11,6 +11,7 @@ import customtkinter
 import sqlite3
 import datetime
 
+
 # Main window
 main_window = tk.Tk()
 main_window.geometry("1540x810+0+0")
